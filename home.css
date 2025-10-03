@@ -1,0 +1,23 @@
+h1 {
+    color: aqua;
+    background-color: blueviolet;
+    padding-left: 30px;
+}
+
+h2 {
+    color:aqua;
+    background-color: blueviolet;
+    padding-bottom: 33px;
+}
+
+h3 {
+    color:aqua;
+    background-color: blueviolet;
+    padding-right: 30px;
+}
+
+p {
+    color:aqua;
+    background-color: blueviolet;
+    padding-top: 30px;
+}

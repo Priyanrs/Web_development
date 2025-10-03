@@ -1,0 +1,12 @@
+#shopping{
+    color: blue; background-color: brown;
+    border-width: 20px;
+    border-style: double;
+    border-color: blueviolet;
+}
+#hello{
+    color: black; background-color: aqua;
+    border-width: 30px;
+    border-style: groove;
+    border-color: blue;
+}
